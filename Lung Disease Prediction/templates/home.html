@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Lung Disease Prediction</title>
+
+    <style>
+        body {
+            font-family: 'Arial', sans-serif;
+            background-color: #f5f5f5;
+            margin: 0;
+            padding: 0;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            height: 100vh;
+        }
+
+        h1 {
+            text-align: center;
+            color: #333;
+        }
+
+        form {
+            background-color: #fff;
+            padding: 20px;
+            border-radius: 8px;
+            box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+            width: 300px;
+        }
+
+        label {
+            display: block;
+            margin-bottom: 8px;
+            color: #333;
+        }
+
+        input {
+            width: 100%;
+            padding: 8px;
+            margin-bottom: 12px;
+            box-sizing: border-box;
+            border: 1px solid #ccc;
+            border-radius: 4px;
+        }
+
+        button {
+            background-color: #4caf50;
+            color: #fff;
+            padding: 10px;
+            border: none;
+            border-radius: 4px;
+            cursor: pointer;
+            width: 100%;
+        }
+
+        button:hover {
+            background-color: #45a049;
+        }
+    </style>
+</head>
+<body>
+
+    <h1>Lung Disease Prediction</h1>
+
+    <form id="lungForm" action="{{url_for('predict')}}" method="post" >
+        <br><br><BR><br><BR><BR><br><br>
+        <label for="age">Age:</label>
+        <input type="text" id="age" name="age" required>
+
+        <label for="smoke">Smoke:</label>
+        <input type="text" id="smoke" name="smoke" required>
+
+        <label for="fvc">FVC:</label>
+        <input type="text" id="fvc" name="fvc" required><br>
+
+        <label for="fec1">FEC1:</label>
+        <input type="text" id="fec1" name="fec1" required><br>
+
+        <label for="pefr">PEFR:</label>
+        <input type="text" id="pefr" name="pefr" required><br>
+
+        <label for="o2">O2:</label>
+        <input type="text" id="o2" name="o2" required><br>
+
+        <label for="abgO2">ABG-P-O2:</label>
+        <input type="text" id="abgO2" name="abgO2" required><br>
+
+        <label for="abgCO2">ABG-P-CO2:</label>
+        <input type="text" id="abgCO2" name="abgCO2" required><br>
+
+        <label for="abgPH">ABG-pH Level:</label>
+        <input type="text" id="abgPH" name="abgPH" required><br>
+
+        <label for="asthma">Asthma:</label>
+        <input type="text" id="asthma" name="asthma" required><br>
+
+        <label for="otherDiseases">Other Diseases:</label>
+        <input type="text" id="otherDiseases" name="otherDiseases" required><br>
+
+        <input type="submit" value="predict">Predict</input>
+    </form>
+
+
+
+</body>
+</html>
